@@ -1,12 +1,26 @@
-# Technical Reference
+# API Overview (Non-sensitive)
 
-This section provides a high-level technical overview of Omnexa platforms.
+This document provides a high-level overview of Omnexa’s API architecture.
+It is intended for internal reference and onboarding purposes only.
 
-It serves as a reference for engineers to understand architecture decisions, workflows, and system structure.
+> ⚠️ Note: This document does NOT contain sensitive credentials, secrets, or internal tokens.
 
-## Covered Topics
-- Platform architecture
-- Frontend structure
-- Backend structure
-- Multi-tenant approach
-- Authentication & authorization
+---
+
+## API Philosophy
+
+Omnexa APIs are designed to be:
+- RESTful
+- Scalable
+- Tenant-aware
+- Secure by default
+
+Each request is scoped to a **specific tenant**, either by:
+- Subdomain
+- Token payload (tenantId)
+- Middleware validation on the backend
+
+---
+
+## General API Structure
+
