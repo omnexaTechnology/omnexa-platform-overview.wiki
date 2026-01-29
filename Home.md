@@ -17,7 +17,7 @@ This documentation describes how teams collaborate, responsibilities per role, a
 
 ## 🔗 Technical Reference
 - [API Overview (Non-sensitive)](./api.md)
-- [Environments & Config](./environments.md)
+
 
 ---
 
